@@ -34,7 +34,7 @@
 
 | Company | Role | Duration |
 | :--- | :--- | :--- |
-| **P-41** | **Developer** | **Sep 2025 - Present** |
+| **** | **Developer** | **Sep 2025 - Present** |
 | Dentsu | Full Stack Developer | Jul 2022 - Aug 2025 |
 
 <br/>
